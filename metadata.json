@@ -1,0 +1,6 @@
+{
+  "name": "Advance Tracker",
+  "description": "Employee advance ledger, EMI recovery tracker, photo directory, and month-end Excel & PDF reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
